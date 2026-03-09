@@ -354,6 +354,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2024, 10, 12),
         "Finados": date(2024, 11, 2),
         "Proclamação da República": date(2024, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2024, 11, 20),
         "Natal": date(2024, 12, 25),
     },
     "2025": {
@@ -368,6 +369,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2025, 10, 12),
         "Finados": date(2025, 11, 2),
         "Proclamação da República": date(2025, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2025, 11, 20),
         "Natal": date(2025, 12, 25),
     },
     "2026": {
@@ -382,6 +384,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2026, 10, 12),
         "Finados": date(2026, 11, 2),
         "Proclamação da República": date(2026, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2026, 11, 20),
         "Natal": date(2026, 12, 25),
     },
     "2027": {
@@ -396,6 +399,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2027, 10, 12),
         "Finados": date(2027, 11, 2),
         "Proclamação da República": date(2027, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2027, 11, 20),
         "Natal": date(2027, 12, 25),
     },
     "2028": {
@@ -410,6 +414,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2028, 10, 12),
         "Finados": date(2028, 11, 2),
         "Proclamação da República": date(2028, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2028, 11, 20),
         "Natal": date(2028, 12, 25),
     },
     "2029": {
@@ -424,6 +429,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2029, 10, 12),
         "Finados": date(2029, 11, 2),
         "Proclamação da República": date(2029, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2029, 11, 20),
         "Natal": date(2029, 12, 25),
     },
     "2030": {
@@ -438,6 +444,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2030, 10, 12),
         "Finados": date(2030, 11, 2),
         "Proclamação da República": date(2030, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2030, 11, 20),
         "Natal": date(2030, 12, 25),
     },
     "2031": {
@@ -452,6 +459,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2031, 10, 12),
         "Finados": date(2031, 11, 2),
         "Proclamação da República": date(2031, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2031, 11, 20),
         "Natal": date(2031, 12, 25),
     },
     "2032": {
@@ -466,6 +474,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2032, 10, 12),
         "Finados": date(2032, 11, 2),
         "Proclamação da República": date(2032, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2032, 11, 20),
         "Natal": date(2032, 12, 25),
     },
     "2033": {
@@ -480,6 +489,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2033, 10, 12),
         "Finados": date(2033, 11, 2),
         "Proclamação da República": date(2033, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2033, 11, 20),
         "Natal": date(2033, 12, 25),
     },
     "2034": {
@@ -494,6 +504,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2034, 10, 12),
         "Finados": date(2034, 11, 2),
         "Proclamação da República": date(2034, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2034, 11, 20),
         "Natal": date(2034, 12, 25),
     },
     "2035": {
@@ -508,6 +519,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2035, 10, 12),
         "Finados": date(2035, 11, 2),
         "Proclamação da República": date(2035, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2035, 11, 20),
         "Natal": date(2035, 12, 25),
     },
     "2036": {
@@ -522,6 +534,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2036, 10, 12),
         "Finados": date(2036, 11, 2),
         "Proclamação da República": date(2036, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2036, 11, 20),
         "Natal": date(2036, 12, 25),
     },
     "2037": {
@@ -536,6 +549,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2037, 10, 12),
         "Finados": date(2037, 11, 2),
         "Proclamação da República": date(2037, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2037, 11, 20),
         "Natal": date(2037, 12, 25),
     },
     "2038": {
@@ -550,6 +564,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2038, 10, 12),
         "Finados": date(2038, 11, 2),
         "Proclamação da República": date(2038, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2038, 11, 20),
         "Natal": date(2038, 12, 25),
     },
     "2039": {
@@ -564,6 +579,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2039, 10, 12),
         "Finados": date(2039, 11, 2),
         "Proclamação da República": date(2039, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2039, 11, 20),
         "Natal": date(2039, 12, 25),
     },
     "2040": {
@@ -578,6 +594,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2040, 10, 12),
         "Finados": date(2040, 11, 2),
         "Proclamação da República": date(2040, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2040, 11, 20),
         "Natal": date(2040, 12, 25),
     },
     "2041": {
@@ -592,6 +609,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2041, 10, 12),
         "Finados": date(2041, 11, 2),
         "Proclamação da República": date(2041, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2041, 11, 20),
         "Natal": date(2041, 12, 25),
     },
     "2042": {
@@ -606,6 +624,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2042, 10, 12),
         "Finados": date(2042, 11, 2),
         "Proclamação da República": date(2042, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2042, 11, 20),
         "Natal": date(2042, 12, 25),
     },
     "2043": {
@@ -620,6 +639,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2043, 10, 12),
         "Finados": date(2043, 11, 2),
         "Proclamação da República": date(2043, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2043, 11, 20),
         "Natal": date(2043, 12, 25),
     },
     "2044": {
@@ -634,6 +654,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2044, 10, 12),
         "Finados": date(2044, 11, 2),
         "Proclamação da República": date(2044, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2044, 11, 20),
         "Natal": date(2044, 12, 25),
     },
     "2045": {
@@ -648,6 +669,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2045, 10, 12),
         "Finados": date(2045, 11, 2),
         "Proclamação da República": date(2045, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2045, 11, 20),
         "Natal": date(2045, 12, 25),
     },
     "2046": {
@@ -662,6 +684,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2046, 10, 12),
         "Finados": date(2046, 11, 2),
         "Proclamação da República": date(2046, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2046, 11, 20),
         "Natal": date(2046, 12, 25),
     },
     "2047": {
@@ -676,6 +699,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2047, 10, 12),
         "Finados": date(2047, 11, 2),
         "Proclamação da República": date(2047, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2047, 11, 20),
         "Natal": date(2047, 12, 25),
     },
     "2048": {
@@ -690,6 +714,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2048, 10, 12),
         "Finados": date(2048, 11, 2),
         "Proclamação da República": date(2048, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2048, 11, 20),
         "Natal": date(2048, 12, 25),
     },
     "2049": {
@@ -704,6 +729,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2049, 10, 12),
         "Finados": date(2049, 11, 2),
         "Proclamação da República": date(2049, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2049, 11, 20),
         "Natal": date(2049, 12, 25),
     },
     "2050": {
@@ -718,6 +744,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2050, 10, 12),
         "Finados": date(2050, 11, 2),
         "Proclamação da República": date(2050, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2050, 11, 20),
         "Natal": date(2050, 12, 25),
     },
     "2051": {
@@ -732,6 +759,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2051, 10, 12),
         "Finados": date(2051, 11, 2),
         "Proclamação da República": date(2051, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2051, 11, 20),
         "Natal": date(2051, 12, 25),
     },
     "2052": {
@@ -746,6 +774,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2052, 10, 12),
         "Finados": date(2052, 11, 2),
         "Proclamação da República": date(2052, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2052, 11, 20),
         "Natal": date(2052, 12, 25),
     },
     "2053": {
@@ -760,6 +789,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2053, 10, 12),
         "Finados": date(2053, 11, 2),
         "Proclamação da República": date(2053, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2053, 11, 20),
         "Natal": date(2053, 12, 25),
     },
     "2054": {
@@ -774,6 +804,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2054, 10, 12),
         "Finados": date(2054, 11, 2),
         "Proclamação da República": date(2054, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2054, 11, 20),
         "Natal": date(2054, 12, 25),
     },
     "2055": {
@@ -788,6 +819,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2055, 10, 12),
         "Finados": date(2055, 11, 2),
         "Proclamação da República": date(2055, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2055, 11, 20),
         "Natal": date(2055, 12, 25),
     },
     "2056": {
@@ -802,6 +834,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2056, 10, 12),
         "Finados": date(2056, 11, 2),
         "Proclamação da República": date(2056, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2056, 11, 20),
         "Natal": date(2056, 12, 25),
     },
     "2057": {
@@ -816,6 +849,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2057, 10, 12),
         "Finados": date(2057, 11, 2),
         "Proclamação da República": date(2057, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2057, 11, 20),
         "Natal": date(2057, 12, 25),
     },
     "2058": {
@@ -830,6 +864,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2058, 10, 12),
         "Finados": date(2058, 11, 2),
         "Proclamação da República": date(2058, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2058, 11, 20),
         "Natal": date(2058, 12, 25),
     },
     "2059": {
@@ -844,6 +879,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2059, 10, 12),
         "Finados": date(2059, 11, 2),
         "Proclamação da República": date(2059, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2059, 11, 20),
         "Natal": date(2059, 12, 25),
     },
     "2060": {
@@ -858,6 +894,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2060, 10, 12),
         "Finados": date(2060, 11, 2),
         "Proclamação da República": date(2060, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2060, 11, 20),
         "Natal": date(2060, 12, 25),
     },
     "2061": {
@@ -872,6 +909,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2061, 10, 12),
         "Finados": date(2061, 11, 2),
         "Proclamação da República": date(2061, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2061, 11, 20),
         "Natal": date(2061, 12, 25),
     },
     "2062": {
@@ -886,6 +924,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2062, 10, 12),
         "Finados": date(2062, 11, 2),
         "Proclamação da República": date(2062, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2062, 11, 20),
         "Natal": date(2062, 12, 25),
     },
     "2063": {
@@ -900,6 +939,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2063, 10, 12),
         "Finados": date(2063, 11, 2),
         "Proclamação da República": date(2063, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2063, 11, 20),
         "Natal": date(2063, 12, 25),
     },
     "2064": {
@@ -914,6 +954,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2064, 10, 12),
         "Finados": date(2064, 11, 2),
         "Proclamação da República": date(2064, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2064, 11, 20),
         "Natal": date(2064, 12, 25),
     },
     "2065": {
@@ -928,6 +969,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2065, 10, 12),
         "Finados": date(2065, 11, 2),
         "Proclamação da República": date(2065, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2065, 11, 20),
         "Natal": date(2065, 12, 25),
     },
     "2066": {
@@ -942,6 +984,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2066, 10, 12),
         "Finados": date(2066, 11, 2),
         "Proclamação da República": date(2066, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2066, 11, 20),
         "Natal": date(2066, 12, 25),
     },
     "2067": {
@@ -956,6 +999,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2067, 10, 12),
         "Finados": date(2067, 11, 2),
         "Proclamação da República": date(2067, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2067, 11, 20),
         "Natal": date(2067, 12, 25),
     },
     "2068": {
@@ -970,6 +1014,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(2068, 10, 12),
         "Finados": date(2068, 11, 2),
         "Proclamação da República": date(2068, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(2068, 11, 20),
         "Natal": date(2068, 12, 25),
     },
     "1969": {
@@ -984,6 +1029,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1969, 10, 12),
         "Finados": date(1969, 11, 2),
         "Proclamação da República": date(1969, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1969, 11, 20),
         "Natal": date(1969, 12, 25),
     },
     "1970": {
@@ -998,6 +1044,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1970, 10, 12),
         "Finados": date(1970, 11, 2),
         "Proclamação da República": date(1970, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1970, 11, 20),
         "Natal": date(1970, 12, 25),
     },
     "1971": {
@@ -1012,6 +1059,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1971, 10, 12),
         "Finados": date(1971, 11, 2),
         "Proclamação da República": date(1971, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1971, 11, 20),
         "Natal": date(1971, 12, 25),
     },
     "1972": {
@@ -1026,6 +1074,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1972, 10, 12),
         "Finados": date(1972, 11, 2),
         "Proclamação da República": date(1972, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1972, 11, 20),
         "Natal": date(1972, 12, 25),
     },
     "1973": {
@@ -1040,6 +1089,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1973, 10, 12),
         "Finados": date(1973, 11, 2),
         "Proclamação da República": date(1973, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1973, 11, 20),
         "Natal": date(1973, 12, 25),
     },
     "1974": {
@@ -1054,6 +1104,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1974, 10, 12),
         "Finados": date(1974, 11, 2),
         "Proclamação da República": date(1974, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1974, 11, 20),
         "Natal": date(1974, 12, 25),
     },
     "1975": {
@@ -1068,6 +1119,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1975, 10, 12),
         "Finados": date(1975, 11, 2),
         "Proclamação da República": date(1975, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1975, 11, 20),
         "Natal": date(1975, 12, 25),
     },
     "1976": {
@@ -1082,6 +1134,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1976, 10, 12),
         "Finados": date(1976, 11, 2),
         "Proclamação da República": date(1976, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1976, 11, 20),
         "Natal": date(1976, 12, 25),
     },
     "1977": {
@@ -1096,6 +1149,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1977, 10, 12),
         "Finados": date(1977, 11, 2),
         "Proclamação da República": date(1977, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1977, 11, 20),
         "Natal": date(1977, 12, 25),
     },
     "1978": {
@@ -1110,6 +1164,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1978, 10, 12),
         "Finados": date(1978, 11, 2),
         "Proclamação da República": date(1978, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1978, 11, 20),
         "Natal": date(1978, 12, 25),
     },
     "1979": {
@@ -1124,6 +1179,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1979, 10, 12),
         "Finados": date(1979, 11, 2),
         "Proclamação da República": date(1979, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1979, 11, 20),
         "Natal": date(1979, 12, 25),
     },
     "1980": {
@@ -1138,6 +1194,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1980, 10, 12),
         "Finados": date(1980, 11, 2),
         "Proclamação da República": date(1980, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1980, 11, 20),
         "Natal": date(1980, 12, 25),
     },
     "1981": {
@@ -1152,6 +1209,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1981, 10, 12),
         "Finados": date(1981, 11, 2),
         "Proclamação da República": date(1981, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1981, 11, 20),
         "Natal": date(1981, 12, 25),
     },
     "1982": {
@@ -1166,6 +1224,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1982, 10, 12),
         "Finados": date(1982, 11, 2),
         "Proclamação da República": date(1982, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1982, 11, 20),
         "Natal": date(1982, 12, 25),
     },
     "1983": {
@@ -1180,6 +1239,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1983, 10, 12),
         "Finados": date(1983, 11, 2),
         "Proclamação da República": date(1983, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1983, 11, 20),
         "Natal": date(1983, 12, 25),
     },
     "1984": {
@@ -1194,6 +1254,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1984, 10, 12),
         "Finados": date(1984, 11, 2),
         "Proclamação da República": date(1984, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1984, 11, 20),
         "Natal": date(1984, 12, 25),
     },
     "1985": {
@@ -1208,6 +1269,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1985, 10, 12),
         "Finados": date(1985, 11, 2),
         "Proclamação da República": date(1985, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1985, 11, 20),
         "Natal": date(1985, 12, 25),
     },
     "1986": {
@@ -1222,6 +1284,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1986, 10, 12),
         "Finados": date(1986, 11, 2),
         "Proclamação da República": date(1986, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1986, 11, 20),
         "Natal": date(1986, 12, 25),
     },
     "1987": {
@@ -1236,6 +1299,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1987, 10, 12),
         "Finados": date(1987, 11, 2),
         "Proclamação da República": date(1987, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1987, 11, 20),
         "Natal": date(1987, 12, 25),
     },
     "1988": {
@@ -1250,6 +1314,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1988, 10, 12),
         "Finados": date(1988, 11, 2),
         "Proclamação da República": date(1988, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1988, 11, 20),
         "Natal": date(1988, 12, 25),
     },
     "1989": {
@@ -1264,6 +1329,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1989, 10, 12),
         "Finados": date(1989, 11, 2),
         "Proclamação da República": date(1989, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1989, 11, 20),
         "Natal": date(1989, 12, 25),
     },
     "1990": {
@@ -1278,6 +1344,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1990, 10, 12),
         "Finados": date(1990, 11, 2),
         "Proclamação da República": date(1990, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1990, 11, 20),
         "Natal": date(1990, 12, 25),
     },
     "1991": {
@@ -1292,6 +1359,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1991, 10, 12),
         "Finados": date(1991, 11, 2),
         "Proclamação da República": date(1991, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1991, 11, 20),
         "Natal": date(1991, 12, 25),
     },
     "1992": {
@@ -1306,6 +1374,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1992, 10, 12),
         "Finados": date(1992, 11, 2),
         "Proclamação da República": date(1992, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1992, 11, 20),
         "Natal": date(1992, 12, 25),
     },
     "1993": {
@@ -1320,6 +1389,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1993, 10, 12),
         "Finados": date(1993, 11, 2),
         "Proclamação da República": date(1993, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1993, 11, 20),
         "Natal": date(1993, 12, 25),
     },
     "1994": {
@@ -1334,6 +1404,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1994, 10, 12),
         "Finados": date(1994, 11, 2),
         "Proclamação da República": date(1994, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1994, 11, 20),
         "Natal": date(1994, 12, 25),
     },
     "1995": {
@@ -1348,6 +1419,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1995, 10, 12),
         "Finados": date(1995, 11, 2),
         "Proclamação da República": date(1995, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1995, 11, 20),
         "Natal": date(1995, 12, 25),
     },
     "1996": {
@@ -1362,6 +1434,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1996, 10, 12),
         "Finados": date(1996, 11, 2),
         "Proclamação da República": date(1996, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1996, 11, 20),
         "Natal": date(1996, 12, 25),
     },
     "1997": {
@@ -1376,6 +1449,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1997, 10, 12),
         "Finados": date(1997, 11, 2),
         "Proclamação da República": date(1997, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1997, 11, 20),
         "Natal": date(1997, 12, 25),
     },
     "1998": {
@@ -1390,6 +1464,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1998, 10, 12),
         "Finados": date(1998, 11, 2),
         "Proclamação da República": date(1998, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1998, 11, 20),
         "Natal": date(1998, 12, 25),
     },
     "1999": {
@@ -1404,6 +1479,7 @@ HOLIDAYS = {
         "Nossa Sr.a Aparecida - Padroeira do Brasil": date(1999, 10, 12),
         "Finados": date(1999, 11, 2),
         "Proclamação da República": date(1999, 11, 15),
+        "Dia Nacional de Zumbi e da Consciência Negra": date(1999, 11, 20),
         "Natal": date(1999, 12, 25),
     },
 }
