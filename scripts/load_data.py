@@ -17,6 +17,8 @@ def generate_holidays_file(holidays):
     holidays_by_year = defaultdict(dict)
     for holiday in holidays:
         date = datetime.strptime(holiday['date'], '%d/%m/%y')
+        if date.year < 2000:
+            date = date.replace(year=date.year + 100)
         holiday_name = holiday['name']
         if holiday_name in holidays_by_year[date.year]:
             holiday_name += ' 2'
